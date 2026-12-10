@@ -66,7 +66,7 @@ const LoginScreen = () => {
                 setTimeout(() => {
                     setErrorMessage('');
                 }, 2000);
-            } else {
+            } else { 
                 setErrorMessage(error.message || "Network error. Please try again.");
                 setTimeout(() => {
                     setErrorMessage('');
