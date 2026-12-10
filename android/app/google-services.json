@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "691961051821",
+    "project_id": "eurekaforbas",
+    "storage_bucket": "eurekaforbas.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:691961051821:android:47ca422fc041a57316e424",
+        "android_client_info": {
+          "package_name": "com.eurekaforbas"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCSU1Ggsh9bVaJ2NLsI1J4lzxzyiGlpqSo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

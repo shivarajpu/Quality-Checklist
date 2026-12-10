@@ -1,0 +1,13 @@
+{
+  "migIndex": 1,
+  "data": [
+    {
+      "path": "assets/fonts/Inter_24pt-Bold.ttf",
+      "sha1": "a3fca01f38566345ad860db12b7359c58059b0ab"
+    },
+    {
+      "path": "assets/fonts/MomoSignature.ttf",
+      "sha1": "5bc8b96c4016e7856d5e57f087a7214dac496697"
+    }
+  ]
+}
